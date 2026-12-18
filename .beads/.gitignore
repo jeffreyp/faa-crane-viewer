@@ -57,3 +57,8 @@ daemon.*
 .beads-credential-key
 proxied_server_client_info.json
 backup/
+
+# Added by bd (missing required patterns)
+dolt-server-config.yaml
+http_target.json
+http_local_metadata.json
